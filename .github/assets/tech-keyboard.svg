@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="Tech stack keyboard: JavaScript, TypeScript, React, Next.js, Tailwind, Three.js, Node.js, Express, Python, PostgreSQL, MongoDB, Firebase, Git, GitHub, Docker, Linux, Figma, Vercel">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#1b2133"/><stop offset="1" stop-color="#070a12"/></radialGradient>
+  <linearGradient id="gl" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".45" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1f24"/><stop offset="1" stop-color="#050506"/></linearGradient>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<style>
+  .ab{font-family:"Arial Black","Helvetica Neue",Arial,sans-serif;font-weight:900;text-anchor:middle;letter-spacing:-1px}
+  .lb{font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;text-anchor:middle;opacity:.75}
+  .sc{font-family:Arial,Helvetica,sans-serif;font-size:9px;font-weight:700;opacity:.5}
+  .cap{animation:press 6.3s ease-in-out infinite}
+  @keyframes press{0%,12%,100%{transform:translateY(0)}4%{transform:translateY(15px)}8%{transform:translateY(0)}}
+  .st{fill:#fff;animation:tw 3s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+  .t{font-family:"Arial Black",Arial,sans-serif;font-weight:900;fill:#fff;text-anchor:middle}
+</style>
+<rect width="900" height="470" rx="18" fill="url(#bg)"/>
+<circle class="st" cx="137" cy="89" r="1.5" style="animation-delay:0.4s"/><circle class="st" cx="274" cy="178" r="2.0" style="animation-delay:0.8s"/><circle class="st" cx="411" cy="267" r="1.0" style="animation-delay:1.2s"/><circle class="st" cx="548" cy="356" r="1.5" style="animation-delay:1.6s"/><circle class="st" cx="685" cy="445" r="2.0" style="animation-delay:2.0s"/><circle class="st" cx="822" cy="64" r="1.0" style="animation-delay:2.4s"/><circle class="st" cx="59" cy="153" r="1.5" style="animation-delay:0.0s"/><circle class="st" cx="196" cy="242" r="2.0" style="animation-delay:0.4s"/><circle class="st" cx="333" cy="331" r="1.0" style="animation-delay:0.8s"/><circle class="st" cx="470" cy="420" r="1.5" style="animation-delay:1.2s"/><circle class="st" cx="607" cy="39" r="2.0" style="animation-delay:1.6s"/><circle class="st" cx="744" cy="128" r="1.0" style="animation-delay:2.0s"/><circle class="st" cx="881" cy="217" r="1.5" style="animation-delay:2.4s"/><circle class="st" cx="118" cy="306" r="2.0" style="animation-delay:0.0s"/><circle class="st" cx="255" cy="395" r="1.0" style="animation-delay:0.4s"/><circle class="st" cx="392" cy="14" r="1.5" style="animation-delay:0.8s"/><circle class="st" cx="529" cy="103" r="2.0" style="animation-delay:1.2s"/><circle class="st" cx="666" cy="192" r="1.0" style="animation-delay:1.6s"/><circle class="st" cx="803" cy="281" r="1.5" style="animation-delay:2.0s"/><circle class="st" cx="40" cy="370" r="2.0" style="animation-delay:2.4s"/><circle class="st" cx="177" cy="459" r="1.0" style="animation-delay:0.0s"/><circle class="st" cx="314" cy="78" r="1.5" style="animation-delay:0.4s"/><circle class="st" cx="451" cy="167" r="2.0" style="animation-delay:0.8s"/><circle class="st" cx="588" cy="256" r="1.0" style="animation-delay:1.2s"/><circle class="st" cx="725" cy="345" r="1.5" style="animation-delay:1.6s"/><circle class="st" cx="862" cy="434" r="2.0" style="animation-delay:2.0s"/><circle class="st" cx="99" cy="53" r="1.0" style="animation-delay:2.4s"/><circle class="st" cx="236" cy="142" r="1.5" style="animation-delay:0.0s"/><circle class="st" cx="373" cy="231" r="2.0" style="animation-delay:0.4s"/><circle class="st" cx="510" cy="320" r="1.0" style="animation-delay:0.8s"/><circle class="st" cx="647" cy="409" r="1.5" style="animation-delay:1.2s"/><circle class="st" cx="784" cy="28" r="2.0" style="animation-delay:1.6s"/><circle class="st" cx="21" cy="117" r="1.0" style="animation-delay:2.0s"/><circle class="st" cx="158" cy="206" r="1.5" style="animation-delay:2.4s"/><circle class="st" cx="295" cy="295" r="2.0" style="animation-delay:0.0s"/><circle class="st" cx="432" cy="384" r="1.0" style="animation-delay:0.4s"/><circle class="st" cx="569" cy="3" r="1.5" style="animation-delay:0.8s"/><circle class="st" cx="706" cy="92" r="2.0" style="animation-delay:1.2s"/><circle class="st" cx="843" cy="181" r="1.0" style="animation-delay:1.6s"/>
+<text x="450.0" y="48" class="t" font-size="34">Tech Stack</text>
+<text x="450.0" y="70" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#8b93a7">(the keys press themselves — try the real one on the site)</text>
+<g transform="translate(150 105) scale(0.95) matrix(1 0.05 -0.22 0.64 0 0)">
+  <rect x="-6" y="40" width="744" height="396" rx="30" fill="#000" opacity=".7" filter="url(#sh)"/>
+  <rect x="0" y="22" width="732" height="384" rx="26" fill="#020203"/>
+  <rect width="732" height="384" rx="26" fill="url(#plate)" stroke="#2a2d33" stroke-width="2"/>
+<g transform="translate(26 26)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#876c0d"/>
+  <g class="cap" style="animation-delay:0.00s">
+    <rect width="100" height="100" rx="16" fill="#f7c518"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#1a1a1a">Q</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#1a1a1a">JS</text>
+    <text x="50.0" y="86" class="lb" fill="#1a1a1a">JavaScript</text>
+  </g>
+</g>
+<g transform="translate(142 26)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#193f69"/>
+  <g class="cap" style="animation-delay:0.35s">
+    <rect width="100" height="100" rx="16" fill="#2f74c0"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">W</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">TS</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">TypeScript</text>
+  </g>
+</g>
+<g transform="translate(258 26)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#0c6376"/>
+  <g class="cap" style="animation-delay:0.70s">
+    <rect width="100" height="100" rx="16" fill="#16b5d8"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#0b1d26">E</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#0b1d26">⚛</text>
+    <text x="50.0" y="86" class="lb" fill="#0b1d26">React</text>
+  </g>
+</g>
+<g transform="translate(374 26)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#141617"/>
+  <g class="cap" style="animation-delay:1.05s">
+    <rect width="100" height="100" rx="16" fill="#26282b"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">R</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">N</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Next.js</text>
+  </g>
+</g>
+<g transform="translate(490 26)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#075a6c"/>
+  <g class="cap" style="animation-delay:1.40s">
+    <rect width="100" height="100" rx="16" fill="#0ea5c6"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">T</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">TW</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Tailwind</text>
+  </g>
+</g>
+<g transform="translate(606 26)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#808183"/>
+  <g class="cap" style="animation-delay:1.75s">
+    <rect width="100" height="100" rx="16" fill="#e9ecef"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#111">Y</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#111">3D</text>
+    <text x="50.0" y="86" class="lb" fill="#111">Three.js</text>
+  </g>
+</g>
+<g transform="translate(26 142)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#224e19"/>
+  <g class="cap" style="animation-delay:0.35s">
+    <rect width="100" height="100" rx="16" fill="#3e8e2f"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">U</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">NO</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Node.js</text>
+  </g>
+</g>
+<g transform="translate(142 142)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#1f2124"/>
+  <g class="cap" style="animation-delay:0.70s">
+    <rect width="100" height="100" rx="16" fill="#3a3d42"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">I</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">EX</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Express</text>
+  </g>
+</g>
+<g transform="translate(258 142)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#1e405e"/>
+  <g class="cap" style="animation-delay:1.05s">
+    <rect width="100" height="100" rx="16" fill="#3776ab"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">O</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">PY</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Python</text>
+  </g>
+</g>
+<g transform="translate(374 142)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#1c384f"/>
+  <g class="cap" style="animation-delay:1.40s">
+    <rect width="100" height="100" rx="16" fill="#336791"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">P</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">PG</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">PostgreSQL</text>
+  </g>
+</g>
+<g transform="translate(490 142)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#0a5d2d"/>
+  <g class="cap" style="animation-delay:1.75s">
+    <rect width="100" height="100" rx="16" fill="#13aa52"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">A</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">MG</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">MongoDB</text>
+  </g>
+</g>
+<g transform="translate(606 142)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#8c4f00"/>
+  <g class="cap" style="animation-delay:2.10s">
+    <rect width="100" height="100" rx="16" fill="#ff9100"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#1a1a1a">S</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#1a1a1a">FB</text>
+    <text x="50.0" y="86" class="lb" fill="#1a1a1a">Firebase</text>
+  </g>
+</g>
+<g transform="translate(26 258)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#7f2a1a"/>
+  <g class="cap" style="animation-delay:0.70s">
+    <rect width="100" height="100" rx="16" fill="#e84d31"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">D</text>
+    <text x="50.0" y="62.0" class="ab" font-size="36" fill="#fff">GIT</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Git</text>
+  </g>
+</g>
+<g transform="translate(142 258)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#0d0c0c"/>
+  <g class="cap" style="animation-delay:1.05s">
+    <rect width="100" height="100" rx="16" fill="#181717"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">F</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">GH</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">GitHub</text>
+  </g>
+</g>
+<g transform="translate(258 258)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#0f4f7e"/>
+  <g class="cap" style="animation-delay:1.40s">
+    <rect width="100" height="100" rx="16" fill="#1d91e6"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">G</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">DK</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Docker</text>
+  </g>
+</g>
+<g transform="translate(374 258)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#866a07"/>
+  <g class="cap" style="animation-delay:1.75s">
+    <rect width="100" height="100" rx="16" fill="#f4c20d"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#1a1a1a">H</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#1a1a1a">LX</text>
+    <text x="50.0" y="86" class="lb" fill="#1a1a1a">Linux</text>
+  </g>
+</g>
+<g transform="translate(490 258)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#59308c"/>
+  <g class="cap" style="animation-delay:2.10s">
+    <rect width="100" height="100" rx="16" fill="#a259ff"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">J</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">FG</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Figma</text>
+  </g>
+</g>
+<g transform="translate(606 258)">
+  <rect x="2" y="22" width="96" height="100" rx="16" fill="#070707"/>
+  <g class="cap" style="animation-delay:2.45s">
+    <rect width="100" height="100" rx="16" fill="#0d0d0d"/>
+    <rect width="100" height="100" rx="16" fill="url(#gl)"/>
+    <rect x="1.5" y="1.5" width="97" height="97" rx="15" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+    <text x="12" y="17" class="sc" fill="#fff">K</text>
+    <text x="50.0" y="62.0" class="ab" font-size="44" fill="#fff">▲</text>
+    <text x="50.0" y="86" class="lb" fill="#fff">Vercel</text>
+  </g>
+</g>
+</g>
+</svg>
