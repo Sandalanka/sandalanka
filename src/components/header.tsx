@@ -47,7 +47,7 @@ export default function Header() {
         )}
       >
         <Link href="#hero" onClick={() => setOpen(false)} className="font-display text-lg font-bold tracking-tight">
-          {config.name.toLowerCase()}
+          {config.handle}
           <span className="text-muted-foreground">.dev</span>
         </Link>
         <button

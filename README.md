@@ -26,8 +26,8 @@ const isuru = {
 };
 ```
 
-- 🔭 Building **playful, fast web experiences** with React, Next.js and Three.js
-- 🛠️ Full stack: Node.js / Express APIs, PostgreSQL & MongoDB, Docker deployments
+- 💼 Senior Full-Stack Engineer with **5 years** building secure, scalable web apps
+- 🛠️ Laravel & PHP on the backend, Vue.js / React on the front, MySQL & PostgreSQL, deployed on AWS
 - 🎨 Sketch in Figma first, then ship to Vercel
 - ⚡ Fun fact: the tech stack below is a keyboard — on the live site every key is playable
 
@@ -41,15 +41,17 @@ const isuru = {
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,threejs,nodejs,express,py&perline=9" alt="Frontend and backend skills" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,vue,nextjs,tailwind,php,laravel&perline=8" alt="Frontend and backend skills" />
 <br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,git,github,docker,linux,figma,vercel&perline=9" alt="Data, tooling and deploy skills" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mysql,mongodb,firebase,aws&perline=8" alt="Backend, data and cloud skills" />
+<br/>
+<img src="https://skillicons.dev/icons?i=vercel,git,github,docker,linux,figma,threejs&perline=7" alt="Tools and deploy skills" />
 
-| Frontend | Backend | Data | Tools & Deploy |
+| Frontend | Backend | Data & Cloud | Tools |
 |:---:|:---:|:---:|:---:|
-| JavaScript · TypeScript | Node.js · Express | PostgreSQL | Git · GitHub |
-| React · Next.js | Python | MongoDB | Docker · Linux |
-| Tailwind · Three.js | | Firebase | Figma · Vercel |
+| JavaScript · TypeScript | PHP · Laravel | PostgreSQL · MySQL | Git · GitHub |
+| React · Vue.js | Inertia.js · Node.js | MongoDB · Firebase | Docker · Linux |
+| Next.js · Tailwind | NestJS · Express | AWS · Vercel | Figma · Three.js |
 
 </div>
 

@@ -108,6 +108,7 @@ function ProjectDialog({ project, onClose }: { project: Project; onClose: () => 
           <div className="relative mb-6 aspect-[16/7] overflow-hidden rounded-lg">
             <Preview project={project} hovered={false} />
           </div>
+          {project.role && <p className="mb-2 text-xs uppercase tracking-[0.2em] text-muted-foreground">{project.role}</p>}
           <p className="text-lg text-foreground">{project.summary}</p>
           <ul className="ml-4 mt-4 list-disc space-y-2 text-muted-foreground">
             {project.description.map((d, i) => <li key={i}>{d}</li>)}
@@ -117,12 +118,13 @@ function ProjectDialog({ project, onClose }: { project: Project; onClose: () => 
           <div className="mt-3 flex flex-wrap gap-2">
             {project.skills.map((name) => {
               const s = SKILLS.find((k) => k.name === name);
-              if (!s) return null;
               return (
-                <span key={name} title={s.label} className="flex items-center gap-2 rounded-full border border-border bg-secondary/30 px-3 py-1 text-sm">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={s.icon} alt="" className="size-4" />
-                  {s.label}
+                <span key={name} title={s?.label ?? name} className="flex items-center gap-2 rounded-full border border-border bg-secondary/30 px-3 py-1 text-sm">
+                  {s && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={s.icon} alt="" className="size-4" />
+                  )}
+                  {s?.label ?? name}
                 </span>
               );
             })}

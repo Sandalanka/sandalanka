@@ -41,7 +41,7 @@ export function PreloaderProvider({ children }: { children: React.ReactNode }) {
             transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
             className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#0a0a0a]"
           >
-            <div className="flex overflow-hidden font-display text-4xl font-bold tracking-tight md:text-6xl">
+            <div className="flex overflow-hidden font-display text-3xl font-bold tracking-tight sm:text-4xl md:text-6xl">
               {config.name.split("").map((ch, i) => (
                 <motion.span
                   key={i}
@@ -49,7 +49,7 @@ export function PreloaderProvider({ children }: { children: React.ReactNode }) {
                   animate={{ y: 0 }}
                   transition={{ delay: 0.05 * i, duration: 0.6, ease: [0.33, 1, 0.68, 1] }}
                 >
-                  {ch}
+                  {ch === " " ? "\u00A0" : ch}
                 </motion.span>
               ))}
             </div>

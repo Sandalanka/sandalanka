@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { File } from "lucide-react";
-import { SiGithub, SiX } from "react-icons/si";
+import { SiGithub, SiMedium } from "react-icons/si";
 import { FaLinkedin as SiLinkedin } from "react-icons/fa";
 import { config } from "@/data/config";
 import { usePreloader } from "../preloader";
@@ -23,7 +23,7 @@ export default function HeroSection() {
                 <p className="cursor-default text-base text-zinc-400 sm:text-xl">Hi, I am</p>
               </BlurIn>
               <BlurIn delay={0.7}>
-                <h1 className="-ml-1 cursor-default font-display text-7xl font-bold leading-none text-outline md:text-7xl lg:text-8xl xl:text-9xl">
+                <h1 className="-ml-1 cursor-default font-display text-[2.6rem] font-bold leading-none text-outline sm:text-6xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl">
                   {config.nameLines[0]}
                   <br />
                   {config.nameLines[1]}
@@ -47,8 +47,8 @@ export default function HeroSection() {
                     <Link href="#contact">
                       <Button variant="outline">Hire Me</Button>
                     </Link>
-                    <a href={config.social.twitter} target="_blank" rel="noreferrer" aria-label="X">
-                      <Button variant="outline"><SiX size={20} /></Button>
+                    <a href={config.social.medium} target="_blank" rel="noreferrer" aria-label="Medium">
+                      <Button variant="outline"><SiMedium size={20} /></Button>
                     </a>
                     <a href={config.social.github} target="_blank" rel="noreferrer" aria-label="GitHub">
                       <Button variant="outline"><SiGithub size={20} /></Button>
